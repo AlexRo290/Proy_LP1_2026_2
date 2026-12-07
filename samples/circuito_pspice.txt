@@ -1,0 +1,7 @@
+* Circuito de referencia del Entregable 1 (Sintaxis PSpice)
+V1 IZQ 0 DC 5V
+V2 DER 0 DC -3V
+R1 IZQ CENTRO 2
+R2 CENTRO DER 4
+R3 CENTRO 0 8
+.END
