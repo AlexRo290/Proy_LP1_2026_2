@@ -80,7 +80,7 @@ int main(void) {
             default:
                 printf("[AVISO] Opcion no valida.\n");
         }
-    } while (opcion != 5);
+    } while (opcion != 6);
 
     return 0;
 }
